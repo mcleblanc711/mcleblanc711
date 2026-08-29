@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a **Revenue & Yield Coordinator** working with reservation, inventory, and revenue data across a **15-property Canadian Rockies resort portfolio**.
+I'm a **Revenue & Yield Coordinator** working with reservation, inventory, and revenue data across a **16 property Canadian Rockies resort portfolio**.
 
 My background is in hotel revenue and analytics; my work has increasingly moved toward **SQL, Python, automation, forecasting, and applied AI systems**. I like building systems that take messy information, preserve evidence, expose assumptions and record the final decision to track accuracy.
 
