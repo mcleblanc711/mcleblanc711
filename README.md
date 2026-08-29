@@ -16,7 +16,7 @@
 
 I'm a **Revenue & Yield Coordinator** working with reservation, inventory, and revenue data across a **15-property Canadian Rockies resort portfolio**.
 
-My background is in hotel operations and analytics; my work has increasingly moved toward **SQL, Python, automation, forecasting, and applied AI systems**. I like building systems that do more than generate an answer — they structure messy information, preserve evidence, expose assumptions, and make the final decision easier to inspect and improve.
+My background is in hotel revenue and analytics; my work has increasingly moved toward **SQL, Python, automation, forecasting, and applied AI systems**. I like building systems that take messy information, preserve evidence, expose assumptions and record the final decision to track accuracy.
 
 ```text
 hospitality operations
@@ -28,7 +28,7 @@ automation + reproducible pipelines
 forecasting + AI-assisted decision systems
 ```
 
-A lot of my professional hotel work necessarily stays private because it operates on real PMS, reservation, rate, inventory, and guest data. My public projects therefore focus on adjacent problems where I can demonstrate the same underlying engineering and analytical skills.
+The majority of my hotel work necessarily stays private because it operates on real PMS, reservation, rate, inventory, and guest data. My public projects therefore focus on adjacent problems where I can demonstrate the same underlying engineering and analytical skills.
 
 ## Selected work
 
